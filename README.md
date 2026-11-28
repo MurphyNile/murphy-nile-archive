@@ -16,6 +16,10 @@ This archive brings together selected works, texts, research, and references.
 4. [Hum Doom 混沌](works/hum-doom.md)
 5. [Image Against Oppression 圖像對抗暴力](works/image-against-oppression.md)
 
+## Research Writing
+
+- [Image Against Oppression: Adversarial Degradation as a VJ Interface for Critical Encounter with Sensitive Network Images](texts/papers/image-against-oppression.md) — interactives Preprints, 2026. DOI: [10.64560/82107869](https://doi.org/10.64560/82107869).
+
 ## Archive Index
 
 - [Works / 作品](works/README.md)
