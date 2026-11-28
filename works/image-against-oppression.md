@@ -23,3 +23,9 @@ Here, “degradation” is not simply a loss of information, but an ethical and 
 作品并不将“敏感性”视为一种内容类别，而是将其理解为一种界面形式——它始终在平台政策、被想象的集体判断，以及身体承受阈值之间被不断协商。通过对模糊、阈值、时间断裂、位移与黑场节奏的实时调制，表演打断了信息流表面上无缝且清晰的可读性，并暴露出影像在算法相似性机制下被警示、循环、设限与再分发的操作层。由此浮现出的，是一种“界面意识”：也即对在线观看从来不是中性过程的认识——它始终与分发路径、治理机制及情感管理相互耦合。
 
 在这里，“降质”并不只是信息的损失，而是一种伦理与美学策略。它拒绝服从界面对一切都必须变得可辨认、可检索、可分享的要求，同时保留遭遇本身所带来的压力。作品所追问的是：在那些将愤怒货币化的系统内部，我们究竟如何才能负责任地观看；以及平台权力又是如何通过可见性的阈值，悄然编排集体情绪。
+
+## Related paper
+
+[Image Against Oppression: Adversarial Degradation as a VJ Interface for Critical Encounter with Sensitive Network Images](../texts/papers/image-against-oppression.md) — Ziling Zhou (Murphy Nile), interactives Preprints, 5 May 2026. [DOI](https://doi.org/10.64560/82107869).
+
+The paper documents the work’s TouchDesigner and MIDI performance method and develops its account of interface consciousness.

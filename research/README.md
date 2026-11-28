@@ -27,3 +27,7 @@ Continuous prediction and updating can turn choice into routine response.
 The game engine is both medium and infrastructure for image, timing, interaction, and feedback.
 
 游戏引擎既是媒介，也是组织图像、时间、互动与反馈的基础设施。
+
+## Related writing
+
+- [Image Against Oppression: Adversarial Degradation as a VJ Interface for Critical Encounter with Sensitive Network Images](../texts/papers/image-against-oppression.md) (2026, preprint): real-time image degradation, interface consciousness and the ethics of viewing.
