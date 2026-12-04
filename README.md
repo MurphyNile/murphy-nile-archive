@@ -20,8 +20,13 @@ This archive brings together selected works, texts, research, and references.
 
 - [Image Against Oppression: Adversarial Degradation as a VJ Interface for Critical Encounter with Sensitive Network Images](texts/papers/image-against-oppression.md) — interactives Preprints, 2026. DOI: [10.64560/82107869](https://doi.org/10.64560/82107869).
 
+## Tools and Simulators
+
+- [Hero Dome Shanghai — Mapping Simulator](tools/hero-dome-mapping-simulator.md): dual-channel spatial preview for main-screen and ceiling content.
+
 ## Archive Index
 
+- [Tools / 工具](tools/README.md)
 - [Works / 作品](works/README.md)
 - [Texts / 文本](texts/README.md)
 - [Press / 媒体](press/README.md)
